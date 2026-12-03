@@ -33,11 +33,11 @@ No hace falta instalar React Native CLI globalmente. Sin configuración de Fireb
 2. Crea un archivo `.env` en la raíz del proyecto con las credenciales públicas de la app web (nunca incluyas una cuenta de servicio; `.env` está en `.gitignore`, no se sube a GitHub):
 
 ```env
-EXPO_PUBLIC_FIREBASE_API_KEY=AIzaSyD2LyuE-_h5riGiK8ZMTZQ5dTg9-jlPPy0
-EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN=skynova-973a6.firebaseapp.com
-EXPO_PUBLIC_FIREBASE_PROJECT_ID=skynova-973a6
-EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=91768949350
-EXPO_PUBLIC_FIREBASE_APP_ID=1:91768949350:web:53ef6313de3127a9adfba7
+EXPO_PUBLIC_FIREBASE_API_KEY=.........
+EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN=.........
+EXPO_PUBLIC_FIREBASE_PROJECT_ID=.........
+EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=.........
+EXPO_PUBLIC_FIREBASE_APP_ID=.........
 ```
 
 3. Publica las reglas de seguridad: pega `firestore.rules` en Firebase Console (Firestore → Rules) o usa `firebase deploy --only firestore:rules` si tienes Firebase CLI.
